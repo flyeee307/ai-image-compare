@@ -1,0 +1,8 @@
+{
+  // 純靜態網站：Cloudflare Workers 只負責把 public 資料夾裡的檔案送出去，沒有伺服器程式
+  "name": "ai-image-compare",
+  "compatibility_date": "2025-12-01",
+  "assets": {
+    "directory": "./public"
+  }
+}
